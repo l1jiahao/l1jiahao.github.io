@@ -60,6 +60,8 @@ section, article { scroll-margin-top: 24px; }
 .button-primary:hover { background: #1b493e; color: white; text-decoration: none; }
 .text-link { display: inline-flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; }
 .research-proof { display: inline-flex; align-items: center; gap: 12px; margin-top: 27px; font-size: 12px; color: var(--ink); }
+.research-proofs { display: flex; flex-wrap: wrap; gap: 12px 32px; margin-top: 27px; }
+.research-proofs .research-proof { margin-top: 0; }
 .proof-mark { display: grid; place-items: center; width: 29px; height: 29px; border-radius: 50%; background: #e6ece3; color: var(--green); font-size: 15px; }
 .proof-detail { color: var(--muted); margin-left: 12px; }
 .current-research { background: #244d43; color: #f6f8f1; border-radius: 5px; padding: 29px 32px 21px; overflow: hidden; }

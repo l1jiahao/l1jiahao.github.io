@@ -35,11 +35,12 @@
 - 学历只在侧栏中简要展示学校、学位和年份；手机端与联系信息并排显示。
 - 头像使用本人提供的毕业照，经普通裁剪和缩放导出为 768×768 JPEG，未做 AI 重绘。桌面端位于姓名上方，手机端与姓名并排；路径由 `portrait_url` 配置。
 - 统一使用论文署名 Jiahao Li。当前研究为具身智能中的 WAM 记忆与原生长程训练（本人于 11 月 7 日确认可公开此方向）。
-- 当前工作已到代码实验与初步结果阶段、尚无正式论文；结合 simulation、robotics benchmarks 与 RL post-training 开展研究与评测。主题插图为装饰，不是方法结构图或实验结果。
+- 当前记忆方向工作已到代码实验与初步结果阶段、尚无正式论文（另有一篇 AAAI 2027 一作已接收，主题不同、暂不公开，见下方 2026-12-13 更新）；结合 simulation、robotics benchmarks 与 RL post-training 开展研究与评测。主题插图为装饰，不是方法结构图或实验结果。
 - 首屏展示当前方向及 SAVE 一作 / ICLR 2026；首页只精选 SAVE 和 stDiff，全部 7 篇保留在论文页。
 - 2026-11-21 更新：首页新增 `03 / Technical focus` 行式列表（具身智能与生成建模技术栈），`Background` 顺延为 `04 / Background`；重写 SAVE 首页摘要突出 Latent VAE、OT flow matching 与 multi-condition CFG；为 `stDiff` 与 `IJCAI 2025`（`scConCRL`）补齐组织公开代码链接；侧栏与 `twitter:creator` meta 标签接入 X 账号 `@argonx12`。
 - 2026-11-22 更新：为学术主页绑定自定义域名 `argonx.dev`（新增 `CNAME`，更新 `_config.yml` 与 `robots.txt`；Cloudflare 侧配置 DNS-only 解析并在 GitHub Pages 开启强制 HTTPS）；并在 SAVE 论文条目补充独立项目页 `Project Page` 链接（`https://save.argonx.dev`）。
 - 2026-11-24 更新：SAVE v0.2.0 发布至 PyPI（`sc-save`），同步更新 SAVE 论文条目摘要及 `PyPI` 链接（`https://pypi.org/project/sc-save/`）。
+- 2026-12-13 更新：本人确认一篇**具身方向的 AAAI 2027 一作论文已接收**（主题与记忆方向不同；论文题目和内容暂不公开，公开前不要在仓库或页面写入具体主题）。首页首屏新增第二个成果标记"WAM paper · AAAI 2027 · First author · Accepted · Paper forthcoming"（新增 `.research-proofs` 容器），当前研究区块补一句单独说明，`_news/2026-aaai.md` 只展示年份，`_config.yml` description 同步。记忆方向仍是另一项进行中的工作，阶段保持"初步结果"。论文公开后再加入 `_publications/` 和精选。
 - SAVE 接收日及代码公开日尚未获得精确依据，动态只展示年份。
   `date_precision: year` 隐藏月日；`date: 2026-01-01` 仅用于年度分组。
   GitHub 的仓库创建时间不等于转为公开的时间。
