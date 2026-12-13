@@ -4,17 +4,113 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% assign page_description = page.description | default: site.description %}
+  {% assign og_image_url = page.og_image | default: '/assets/images/og-card.png' | absolute_url %}
+  {% assign og_image_alt = page.og_image_alt | default: 'Jiahao Li — World–Action Models for embodied intelligence (argonx.dev)' %}
   <title>{{ page.title }} · {{ site.data.profile.primary_name }}</title>
   <meta name="description" content="{{ page_description | escape }}">
   <meta name="author" content="{{ site.data.profile.primary_name }}">
   <meta name="theme-color" content="#f8f9f5">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.data.profile.primary_name }}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ page.title }} · {{ site.data.profile.primary_name }}">
   <meta property="og:description" content="{{ page_description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ og_image_alt | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title }} · {{ site.data.profile.primary_name }}">
+  <meta name="twitter:description" content="{{ page_description | escape }}">
+  <meta name="twitter:image" content="{{ og_image_url }}">
+  <meta name="twitter:image:alt" content="{{ og_image_alt | escape }}">
   {% if site.data.profile.twitter %}<meta name="twitter:creator" content="@{{ site.data.profile.twitter }}">{% endif %}
+  {%- assign same_as_csv = "" -%}
+  {%- if site.data.profile.github -%}{%- assign same_as_csv = same_as_csv | append: "|https://github.com/" | append: site.data.profile.github -%}{%- endif -%}
+  {%- if site.data.profile.twitter -%}{%- assign same_as_csv = same_as_csv | append: "|https://x.com/" | append: site.data.profile.twitter -%}{%- endif -%}
+  {%- if site.data.profile.huggingface -%}{%- assign same_as_csv = same_as_csv | append: "|https://huggingface.co/" | append: site.data.profile.huggingface -%}{%- endif -%}
+  {%- if site.data.profile.gscholar -%}
+    {%- if site.data.profile.gscholar contains 'scholar.google' -%}{%- assign gscholar_url = site.data.profile.gscholar -%}{%- else -%}{%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}{%- endif -%}
+    {%- assign same_as_csv = same_as_csv | append: "|" | append: gscholar_url -%}
+  {%- endif -%}
+  {%- if site.data.profile.orcid -%}{%- assign same_as_csv = same_as_csv | append: "|https://orcid.org/" | append: site.data.profile.orcid -%}{%- endif -%}
+  {%- if site.data.profile.linkedin -%}{%- assign same_as_csv = same_as_csv | append: "|https://www.linkedin.com/in/" | append: site.data.profile.linkedin -%}{%- endif -%}
+  {%- if site.data.profile.semantic_scholar -%}{%- assign same_as_csv = same_as_csv | append: "|" | append: site.data.profile.semantic_scholar -%}{%- endif -%}
+  {%- assign same_as_list = same_as_csv | remove_first: "|" | split: "|" -%}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "{{ site.url }}/#person",
+        "name": {{ site.data.profile.primary_name | jsonify }},
+        "url": "{{ site.url }}/",
+        "image": "{{ site.data.profile.portrait_url | absolute_url }}",
+        "jobTitle": "Embodied AI Researcher",
+        "description": {{ site.description | jsonify }},
+        "email": "mailto:{{ site.data.profile.email }}",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Fudan University",
+            "sameAs": "https://www.fudan.edu.cn/en/"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Nanchang University",
+            "sameAs": "https://english.ncu.edu.cn/"
+          }
+        ],
+        "knowsAbout": [
+          "Embodied Intelligence",
+          "World-Action Models",
+          "Long-Horizon Memory",
+          "Diffusion Transformers",
+          "Flow Matching",
+          "Diffusion Models",
+          "Reinforcement Learning Post-Training",
+          "Single-Cell Generative Modeling"
+        ],
+        "sameAs": [
+          {%- for link in same_as_list -%}
+          {{ link | jsonify }}{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{ site.url }}/#website",
+        "url": "{{ site.url }}/",
+        "name": {{ site.data.profile.primary_name | jsonify }},
+        "description": {{ site.description | jsonify }},
+        "author": {
+          "@id": "{{ site.url }}/#person"
+        }
+      },
+      {
+        "@type": "{% if page.navbar_title == 'Publications' %}CollectionPage{% else %}ProfilePage{% endif %}",
+        "@id": "{{ page.url | absolute_url }}#webpage",
+        "url": "{{ page.url | absolute_url }}",
+        "name": {{ page.title | append: ' · ' | append: site.data.profile.primary_name | jsonify }},
+        "description": {{ page_description | jsonify }},
+        "isPartOf": {
+          "@id": "{{ site.url }}/#website"
+        },
+        "mainEntity": {
+          "@id": "{{ site.url }}/#person"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "{{ og_image_url }}",
+          "width": 1200,
+          "height": 630
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/monogram.svg' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/lib/fonts/fonts.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v={{ site.time | date: '%s' }}">
