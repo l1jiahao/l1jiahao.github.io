@@ -74,6 +74,12 @@ section, article { scroll-margin-top: 24px; }
 .research-subtitle { color: #d7e4d5; font-size: 15px; margin-bottom: 18px; }
 .current-research-body p:not(.research-subtitle) { font-size: 14px; color: #d4ded5; line-height: 1.75; margin-bottom: 18px; }
 .research-contact { color: #f6f8f1; font-size: 12px; border-bottom: 1px solid #78968a; padding-bottom: 4px; display: inline-block; }
+.agenda-list { margin: 0 0 20px; }
+.agenda-row { padding-block: 11px; border-top: 1px solid #517267; }
+.agenda-row:last-child { border-bottom: 1px solid #517267; }
+.agenda-row dt { font-size: 13px; font-weight: 700; color: #f6f8f1; margin-bottom: 3px; }
+.agenda-row dd { margin: 0; font-size: 13px; color: #d4ded5; line-height: 1.7; }
+.agenda-tag { margin-left: 8px; font-size: 9px; font-weight: 400; letter-spacing: 1.1px; text-transform: uppercase; color: #bcd2a3; }
 .research-contact span { margin-left: 12px; }
 .current-research a:focus-visible { outline-color: #f6f8f1; }
 .memory-illustration { color: #bcd2a3; align-self: center; text-align: center; }
@@ -88,6 +94,11 @@ section, article { scroll-margin-top: 24px; }
 .featured-paper { padding-block: 28px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 225px minmax(0,1fr); gap: 28px; align-items: start; }
 .paper-image { border: 1px solid var(--line); border-radius: 3px; padding: 5px; background: white; margin-top: 3px; }
 .paper-image:hover { border-color: var(--green); }
+.paper-pending { display: grid; place-content: center; gap: 4px; aspect-ratio: 3 / 2; margin-top: 3px; border: 1px solid var(--line); border-radius: 3px; background: white; text-align: center; color: var(--green); }
+.paper-pending span { font-family: var(--serif); font-size: 26px; letter-spacing: -.5px; }
+.paper-pending small { font-size: 10px; letter-spacing: 1.3px; text-transform: uppercase; color: var(--muted); }
+.publication-row .paper-pending span { font-size: 20px; }
+.publication-row .paper-pending small { font-size: 9px; }
 .paper-meta { font-size: 10px; color: var(--green); margin-bottom: 8px; line-height: 1.65; }
 .paper-meta > span { margin-inline: 6px; color: #89948c; }
 .paper-copy h3 { font-size: 25px; letter-spacing: -.6px; margin-bottom: 6px; line-height: 1.2; }

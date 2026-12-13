@@ -2,7 +2,7 @@
 # Template: https://github.com/luost26/academic-homepage
 
 title: "Jiahao Li"
-description: "Jiahao Li — memory and native long-horizon training in World–Action Models (WAMs) for embodied intelligence, with experience in flow matching, diffusion models, simulation, and RL post-training. First author of SAVE (ICLR 2026) and of an accepted AAAI 2027 paper on World–Action Models."
+description: "Jiahao Li — embodied AI researcher working on World–Action Models (WAMs), with a current focus on memory and native long-horizon training; background in DiT, flow matching, diffusion models, and RL post-training. First author of an accepted AAAI-27 paper on World–Action Models and of SAVE (ICLR 2026)."
 url: "https://argonx.dev"
 baseurl: ""   # user site lives at the domain root; must stay empty
 

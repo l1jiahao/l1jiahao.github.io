@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+  Public CV source for https://argonx.dev/assets/files/cv.pdf
+  - Public version: do NOT add employer name, internal projects, unpublished titles or results.
+  - The AAAI-27 paper may only be described as "a first-author paper on World–Action Models (accepted; title forthcoming)".
+  - Rebuild: ./scripts/cv/build-cv.sh
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jiahao Li — CV</title>
+<style>
+  @font-face { font-family: Lato; src: url("../../assets/lib/fonts/Lato-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: Lato; src: url("../../assets/lib/fonts/Lato-700-normal.woff2") format("woff2"); font-weight: 700; }
+  @page { size: A4; margin: 12mm 15mm 11mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Lato, -apple-system, Helvetica, Arial, sans-serif; font-size: 9.2pt; line-height: 1.4; color: #202d2b; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 25pt; letter-spacing: -0.5pt; margin: 0 0 2pt; }
+  .role { color: #245d50; font-weight: 700; font-size: 10.5pt; margin: 0 0 4pt; }
+  .contact { color: #5f6d67; font-size: 8.8pt; margin: 0 0 8pt; }
+  .contact a { color: #5f6d67; text-decoration: none; }
+  h2 { font-size: 8.3pt; letter-spacing: 1.4pt; text-transform: uppercase; color: #245d50; margin: 9pt 0 4pt; padding-bottom: 2.5pt; border-bottom: 0.6pt solid #dce2d9; }
+  p { margin: 0 0 4pt; }
+  .row { display: flex; justify-content: space-between; gap: 12pt; }
+  .row .when { color: #5f6d67; white-space: nowrap; }
+  .entry { margin-bottom: 6pt; }
+  .entry strong { font-weight: 700; }
+  ul { margin: 2pt 0 0; padding-left: 13pt; }
+  li { margin-bottom: 1.5pt; }
+  .pubs li { margin-bottom: 2.5pt; }
+  .venue { color: #245d50; font-weight: 700; }
+  .muted { color: #5f6d67; }
+  .me { font-weight: 700; text-decoration: underline; text-underline-offset: 1.5pt; }
+  .tag { font-size: 7.6pt; letter-spacing: 0.6pt; text-transform: uppercase; color: #245d50; border: 0.6pt solid #b9cbbf; border-radius: 2pt; padding: 0 3pt; margin-left: 4pt; }
+  .skills dt { font-weight: 700; float: left; width: 34mm; }
+  .skills dd { margin: 0 0 2pt 34mm; }
+</style>
+</head>
+<body>
+  <h1>Jiahao Li</h1>
+  <p class="role">Embodied AI Researcher · World–Action Models</p>
+  <p class="contact">argonli.ai@gmail.com · <a href="https://argonx.dev">argonx.dev</a> · <a href="https://github.com/l1jiahao">github.com/l1jiahao</a> · <a href="https://huggingface.co/ArGoN1">huggingface.co/ArGoN1</a> · <a href="https://x.com/argonx12">x.com/argonx12</a></p>
+
+  <h2>Research focus</h2>
+  <p>World–Action Models (WAMs) for embodied intelligence—models that jointly predict how the world evolves and how a robot should act. Current focus: <strong>memory and native long-horizon training</strong>. Foundation in generative modeling (DiT backbones, flow matching, diffusion models), with large-scale training, RL post-training, and evaluation on simulation and robotics benchmarks.</p>
+
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="row"><span><strong>Embodied AI Researcher</strong> · Industry research lab</span><span class="when">2026 – present</span></div>
+    <ul>
+      <li>First-author paper on World–Action Models accepted at <strong>AAAI-27</strong> (title and paper forthcoming).</li>
+      <li>Research on memory mechanisms and native long-horizon training for WAMs (ongoing).</li>
+      <li>Large-scale GPU training; RL post-training; evaluation on simulation and robotics benchmarks.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span><strong>Fudan University</strong> · M.Eng., Computer Science and Technology</span><span class="when">2023 – 2026</span></div>
+    <p class="muted">Generative models for single-cell biology: latent VAEs, DiT, flow matching, diffusion models.</p>
+  </div>
+  <div class="entry">
+    <div class="row"><span><strong>Nanchang University</strong> · B.Eng., Computer Science and Technology</span><span class="when">2019 – 2023</span></div>
+    <p class="muted">Space-weather forecasting and wireless sensor network deployment.</p>
+  </div>
+
+  <h2>Selected publications <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">(<span class="me">underline</span> = me)</span></h2>
+  <ul class="pubs">
+    <li><span class="venue">AAAI-27</span> <span class="me">J. Li</span> et al. First-author paper on World–Action Models (title forthcoming). <em>AAAI Conference on Artificial Intelligence</em>, 2027. <span class="tag">Accepted</span><span class="tag">First author</span></li>
+    <li><span class="venue">ICLR 2026</span> <span class="me">J. Li</span>, J. Dong, P. Ye, X. Zhou, H. Lu, F. Wang. SAVE: A generalizable framework for multi-condition single-cell generation with gene block attention. <em>ICLR</em>, 2026. <span class="tag">First author</span> <span class="muted">Code · PyPI <code>sc-save</code> · Hugging Face</span></li>
+    <li><span class="venue">IJCAI 2025</span> J. Dong, <span class="me">J. Li</span>, F. Wang. Conditional causal representation learning for heterogeneous single-cell RNA data integration and prediction. <em>IJCAI</em>, 2025.</li>
+    <li><span class="venue">BIBM 2025</span> X. Gu, J. Dong, <span class="me">J. Li</span>, F. Wang. scDiformer: A difference-aware transformer for time-series single-cell gene expression forecasting. <em>IEEE BIBM</em>, 2025.</li>
+    <li><span class="venue">Brief. Bioinform. 2024</span> K. Li, <span class="me">J. Li</span>, Y. Tao, F. Wang. stDiff: a diffusion model for imputing spatial transcriptomics through single-cell transcriptomics. <em>Briefings in Bioinformatics</em> 25(3), 2024.</li>
+    <li><span class="venue">IEEE/ACM TCBB 2024</span> J. Dong, <span class="me">J. Li</span>, F. Wang. Deep learning in gene regulatory network inference: a survey. <em>IEEE/ACM TCBB</em> 21(6), 2024.</li>
+    <li><span class="venue">Sensors 2022</span> <span class="me">J. Li</span>, Y. Tao, K. Yuan, R. Tang, Z. Hu, W. Yan, S. Liu. Fruchterman–Reingold hexagon empowered node deployment in wireless sensor network application. <em>Sensors</em> 22(14), 2022. <span class="tag">First author</span></li>
+    <li><span class="venue">Space Weather 2022</span> R. Tang, Y. Tao, <span class="me">J. Li</span>, Z. Chen, X. Deng, H. Li. The short-time prediction of the energetic electron flux in the planetary radiation belt based on stacking ensemble-learning algorithm. <em>Space Weather</em> 20(2), 2022.</li>
+  </ul>
+
+  <h2>Open source</h2>
+  <ul>
+    <li><strong>sc-save</strong> — Python package and CLI for SAVE (ICLR 2026): conditional generation, distribution evaluation, perturbation prediction; released on PyPI with Hugging Face model, demo Space, and reproducibility docs.</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Embodied AI</dt><dd>World–Action Models · action generation · long-horizon memory · RL post-training · simulation &amp; robotics benchmarks</dd>
+    <dt>Generative modeling</dt><dd>DiT &amp; structured attention · optimal-transport flow matching · diffusion models · latent VAEs · classifier-free guidance</dd>
+    <dt>Engineering</dt><dd>PyTorch · Python · large-scale GPU training · uv · pytest · PyPI packaging · Hugging Face Hub</dd>
+  </dl>
+</body>
+</html>

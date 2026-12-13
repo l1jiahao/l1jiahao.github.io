@@ -1,6 +1,7 @@
 ---
 title:          "The short-time prediction of the energetic electron flux in the planetary radiation belt based on stacking ensemble-learning algorithm"
 date:           2022-01-01 00:00:00 +0800
+topic:          earlier
 selected:       false
 pub:            "Space Weather"
 pub_post:       ", Art. no. e2021SW002969"

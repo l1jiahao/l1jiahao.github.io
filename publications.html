@@ -2,7 +2,20 @@
 layout: research
 title: Publications
 navbar_title: Publications
-description: "Publications by Jiahao Li, including SAVE (ICLR 2026), stDiff, and earlier work in single-cell modeling, forecasting, and sensor networks."
+description: "Publications by Jiahao Li: a first-author AAAI-27 paper on World–Action Models (forthcoming), SAVE (ICLR 2026), and earlier work in generative modeling for single-cell biology, forecasting, and sensor networks."
+groups:
+  - key: embodied
+    anchor: embodied-ai
+    title: Embodied AI
+    note: World–Action Models
+  - key: generative
+    anchor: generative-modeling
+    title: Generative modeling
+    note: Machine learning for single-cell biology
+  - key: earlier
+    anchor: earlier-work
+    title: Earlier work
+    note: Undergraduate research
 ---
 <div class="home-grid">
   {% include research_profile.html %}
@@ -10,15 +23,27 @@ description: "Publications by Jiahao Li, including SAVE (ICLR 2026), stDiff, and
     <header class="archive-header">
       <p class="eyebrow">Research archive</p>
       <h1>Publications<span>.</span></h1>
-      <p>Work from my master's and undergraduate studies, spanning generative modeling, single-cell biology, and earlier forecasting and sensor network research.</p>
-      <a class="text-link" href="{{ '/#research' | relative_url }}">Current embodied AI research <span aria-hidden="true">↗</span></a>
+      <p>Embodied AI research first, followed by the generative modeling work it builds on and my earlier undergraduate research.</p>
+      <a class="text-link" href="{{ '/#research' | relative_url }}">Current research agenda <span aria-hidden="true">↗</span></a>
     </header>
-    {% assign pubs_by_year = site.publications | sort: 'date' | reverse | group_by_exp: 'item', "item.date | date: '%Y'" %}
-    <nav class="year-nav" aria-label="Publication years">{% for year in pubs_by_year %}<a href="#year-{{ year.name }}">{{ year.name }}</a>{% endfor %}</nav>
-    {% for year in pubs_by_year %}
-    <section class="publication-year" id="year-{{ year.name }}" aria-labelledby="year-title-{{ year.name }}">
-      <h2 id="year-title-{{ year.name }}">{{ year.name }}<span>{{ year.items | size }} {% if year.items.size == 1 %}publication{% else %}publications{% endif %}</span></h2>
-      {% for item in year.items %}
+    <nav class="year-nav" aria-label="Publication topics">{% for group in page.groups %}<a href="#{{ group.anchor }}">{{ group.title }}</a>{% endfor %}</nav>
+    {% for group in page.groups %}
+    {% assign group_pubs = site.publications | where: 'topic', group.key | sort: 'date' | reverse %}
+    {% assign group_count = group_pubs | size %}
+    {% if group.key == 'embodied' %}{% assign group_count = group_count | plus: 1 %}{% endif %}
+    <section class="publication-year" id="{{ group.anchor }}" aria-labelledby="group-title-{{ group.key }}">
+      <h2 id="group-title-{{ group.key }}">{{ group.title }}<span>{{ group.note }} · {{ group_count }} {% if group_count == 1 %}publication{% else %}publications{% endif %}</span></h2>
+      {% if group.key == 'embodied' %}
+      <article class="publication-row">
+        <div class="paper-pending" aria-hidden="true"><span>AAAI-27</span><small>Forthcoming</small></div>
+        <div>
+          <h3>First-author paper on World–Action Models — title forthcoming</h3>
+          <p class="authors"><strong>Jiahao Li</strong> (first author), et al.</p>
+          <p class="venue"><em>AAAI Conference on Artificial Intelligence (AAAI-27)</em>, accepted, 2027</p>
+        </div>
+      </article>
+      {% endif %}
+      {% for item in group_pubs %}
       <article class="publication-row">
         <img src="{{ item.cover | relative_url }}" alt="Method overview for {{ item.title }}" width="600" height="400" loading="lazy">
         <div>

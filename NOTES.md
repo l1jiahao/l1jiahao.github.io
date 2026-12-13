@@ -15,12 +15,12 @@
 
 | 内容 | 文件 |
 |---|---|
-| 身份、邮箱、学历与可选 CV / Scholar | `_data/profile.yml` |
+| 身份、邮箱、学历与可选 CV / Scholar | `_data/profile.yml`（CV 源文件 `scripts/cv/cv.html`） |
 | 首页简介、当前研究、联系区块 | `index.html` |
 | 公共布局、导航、SEO | `_layouts/research.html` |
 | 个人信息栏、响应式样式 | `_includes/research_profile.html`、`assets/css/research.css` |
 | 论文作者显示 | `_data/authors.yml` |
-| 论文 | `_publications/<年份>/*.md` |
+| 论文 | `_publications/<年份>/*.md`（`topic` 决定论文页分组） |
 | 动态 | `_news/*.md` |
 
 ## 已完成
@@ -36,11 +36,12 @@
 - 头像使用本人提供的毕业照，经普通裁剪和缩放导出为 768×768 JPEG，未做 AI 重绘。桌面端位于姓名上方，手机端与姓名并排；路径由 `portrait_url` 配置。
 - 统一使用论文署名 Jiahao Li。当前研究为具身智能中的 WAM 记忆与原生长程训练（本人于 11 月 7 日确认可公开此方向）。
 - 当前记忆方向工作已到代码实验与初步结果阶段、尚无正式论文（另有一篇 AAAI 2027 一作已接收，主题不同、暂不公开，见下方 2026-12-13 更新）；结合 simulation、robotics benchmarks 与 RL post-training 开展研究与评测。主题插图为装饰，不是方法结构图或实验结果。
-- 首屏展示当前方向及 SAVE 一作 / ICLR 2026；首页只精选 SAVE 和 stDiff，全部 7 篇保留在论文页。
+- 首屏展示当前方向及 SAVE 一作 / ICLR 2026；首页只精选 SAVE 和 stDiff，全部 7 篇保留在论文页（2026-12-13 起首页改为 AAAI-27 占位卡 + SAVE）。
 - 2026-11-21 更新：首页新增 `03 / Technical focus` 行式列表（具身智能与生成建模技术栈），`Background` 顺延为 `04 / Background`；重写 SAVE 首页摘要突出 Latent VAE、OT flow matching 与 multi-condition CFG；为 `stDiff` 与 `IJCAI 2025`（`scConCRL`）补齐组织公开代码链接；侧栏与 `twitter:creator` meta 标签接入 X 账号 `@argonx12`。
 - 2026-11-22 更新：为学术主页绑定自定义域名 `argonx.dev`（新增 `CNAME`，更新 `_config.yml` 与 `robots.txt`；Cloudflare 侧配置 DNS-only 解析并在 GitHub Pages 开启强制 HTTPS）；并在 SAVE 论文条目补充独立项目页 `Project Page` 链接（`https://save.argonx.dev`）。
 - 2026-11-24 更新：SAVE v0.2.0 发布至 PyPI（`sc-save`），同步更新 SAVE 论文条目摘要及 `PyPI` 链接（`https://pypi.org/project/sc-save/`）。
 - 2026-12-13 更新：本人确认一篇**具身方向的 AAAI 2027 一作论文已接收**（主题与记忆方向不同；论文题目和内容暂不公开，公开前不要在仓库或页面写入具体主题）。首页首屏新增第二个成果标记"WAM paper · AAAI 2027 · First author · Accepted · Paper forthcoming"（新增 `.research-proofs` 容器），当前研究区块补一句单独说明，`_news/2026-aaai.md` 只展示年份，`_config.yml` description 同步。记忆方向仍是另一项进行中的工作，阶段保持"初步结果"。论文公开后再加入 `_publications/` 和精选。
+- 2026-12-13 求职导向改版（本人确认）：首屏标题改为 "World–Action Models for embodied intelligence."，记忆改为"当前重点"；成果标记 AAAI-27 排第一；`01 / Research agenda` 用 `.agenda-list` 列出 WAM foundations / Long-horizon memory（current focus）/ Post-training & evaluation，阶段线只对应记忆方向；`02 / Selected work` 改为 AAAI-27 纯文字占位卡（`.paper-pending`，不配图）+ SAVE（摘要强调可迁移到 WAM 的能力），stDiff 改为 `selected: false`；`03 / Capabilities` 四行；`04 / Background` 合并硕士与本科经历；联系区去掉 "roles"（本人在职，避免公开求职信号）；侧栏身份改为 "Embodied AI researcher · Industry"（不写雇主）。论文页按主题分组（`topic: embodied / generative / earlier`，分组定义在 `publications.html` front matter），具身组含 AAAI-27 占位行。新增公开版 CV：源文件 `scripts/cv/cv.html`，`scripts/cv/build-cv.sh` 生成 `assets/files/cv.pdf`，`cv_link` 已开启；公开版不写雇主、未公开题目或结果。
 - SAVE 接收日及代码公开日尚未获得精确依据，动态只展示年份。
   `date_precision: year` 隐藏月日；`date: 2026-01-01` 仅用于年度分组。
   GitHub 的仓库创建时间不等于转为公开的时间。

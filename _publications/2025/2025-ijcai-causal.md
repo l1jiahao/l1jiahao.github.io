@@ -1,6 +1,7 @@
 ---
 title:          "Conditional causal representation learning for heterogeneous single-cell RNA data integration and prediction"
 date:           2025-01-01 00:00:00 +0800
+topic:          generative
 selected:       false
 pub:            "Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI)"
 pub_date:       "2025"

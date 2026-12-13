@@ -1,7 +1,8 @@
 ---
 title:          "stDiff: a diffusion model for imputing spatial transcriptomics through single-cell transcriptomics"
 date:           2024-01-01 00:00:00 +0800
-selected:       true
+topic:          generative
+selected:       false
 selected_order: 2
 short_name: stDiff
 short_venue: Briefings in Bioinformatics

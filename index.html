@@ -1,34 +1,46 @@
 ---
 layout: research
-title: Memory for embodied intelligence
+title: World–Action Models for embodied intelligence
 navbar_title: Home
 ---
 <div class="home-grid">
   {% include research_profile.html %}
   <div class="home-content">
     <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> Embodied intelligence</p>
-      <h1 id="hero-title">Memory for<br><em>embodied intelligence.</em></h1>
-      <p class="hero-intro">I study <strong>native long-horizon training</strong> and <strong>memory in World–Action Models (WAMs)</strong> for embodied intelligence.</p>
-      <p class="hero-background">My technical background combines <strong>flow matching, diffusion models, and latent VAEs</strong>—developed through generative modeling research—with <strong>simulation, robotics benchmarks, and RL post-training</strong>.</p>
+      <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> Embodied intelligence · World–Action Models</p>
+      <h1 id="hero-title">World–Action Models for<br><em>embodied intelligence.</em></h1>
+      <p class="hero-intro">I build <strong>World–Action Models (WAMs)</strong>—models that jointly predict how the world evolves and how a robot should act. My current focus is <strong>memory and native long-horizon training</strong>.</p>
+      <p class="hero-background">I work on embodied AI in industry, building on a generative modeling foundation in <strong>DiT backbones, flow matching, and diffusion models</strong>, together with <strong>large-scale training, simulation and robotics benchmarks, and RL post-training</strong>.</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="#research">Current research <span aria-hidden="true">↓</span></a>
+        <a class="button button-primary" href="#research">Research agenda <span aria-hidden="true">↓</span></a>
         <a class="text-link" href="{{ '/publications' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
       </div>
       <div class="research-proofs">
+        <a class="research-proof" href="#work-aaai27"><span class="proof-mark" aria-hidden="true">↗</span><span><strong>AAAI-27 · World–Action Models</strong><span class="proof-detail">First author · Accepted · Paper forthcoming</span></span></a>
         <a class="research-proof" href="#work-save"><span class="proof-mark" aria-hidden="true">↗</span><span><strong>SAVE · ICLR 2026</strong><span class="proof-detail">First author · Public code</span></span></a>
-        <a class="research-proof" href="#research"><span class="proof-mark" aria-hidden="true">↗</span><span><strong>WAM paper · AAAI 2027</strong><span class="proof-detail">First author · Accepted · Paper forthcoming</span></span></a>
       </div>
     </section>
 
     <section id="research" class="current-research" aria-labelledby="research-title">
-      <div class="section-topline"><p class="eyebrow">01 / Current research</p><span class="research-status"><span aria-hidden="true"></span> Ongoing</span></div>
+      <div class="section-topline"><p class="eyebrow">01 / Research agenda</p><span class="research-status"><span aria-hidden="true"></span> Ongoing</span></div>
       <div class="current-research-body">
         <div>
-          <h2 id="research-title">Native long-horizon training</h2>
-          <p class="research-subtitle">Memory in World–Action Models</p>
-          <p>I focus on native long-horizon training in World–Action Models, with memory as the central research axis. This work investigates how memory mechanisms and native long-horizon training interact over extended horizons, supported by simulation, robotics benchmarks, and RL post-training. The project has progressed through implementation and experiments to preliminary results.</p>
-          <p>Separately, my first-author paper on World–Action Models has been accepted to AAAI 2027; I will share the paper once it is public.</p>
+          <h2 id="research-title">World–Action Models</h2>
+          <p class="research-subtitle">Learning how the world evolves and how to act in it</p>
+          <dl class="agenda-list">
+            <div class="agenda-row">
+              <dt>WAM foundations</dt>
+              <dd>Core modeling questions in World–Action Models. First-author paper accepted at AAAI-27; paper forthcoming.</dd>
+            </div>
+            <div class="agenda-row">
+              <dt>Long-horizon memory <span class="agenda-tag">Current focus</span></dt>
+              <dd>Memory mechanisms and native long-horizon training, so that WAMs can act on what happened minutes ago—not only on the last few frames.</dd>
+            </div>
+            <div class="agenda-row">
+              <dt>Post-training &amp; evaluation</dt>
+              <dd>RL post-training, with evaluation on simulation and robotics benchmarks.</dd>
+            </div>
+          </dl>
           <a class="research-contact" href="mailto:{{ site.data.profile.email }}?subject=WAM%20research">Discuss this research <span aria-hidden="true">↗</span></a>
         </div>
         <div class="memory-illustration" aria-hidden="true">
@@ -46,12 +58,21 @@ navbar_title: Home
           <span>Memory across time</span>
         </div>
       </div>
-      <div class="research-stage"><span>Implementation</span><span aria-hidden="true">→</span><span>Experiments</span><span aria-hidden="true">→</span><strong>Preliminary results</strong></div>
+      <div class="research-stage"><span>Long-horizon memory:</span><span>Implementation</span><span aria-hidden="true">→</span><span>Experiments</span><span aria-hidden="true">→</span><strong>Preliminary results</strong></div>
     </section>
 
     <section id="selected-work" class="selected-work" aria-labelledby="selected-title">
-      <div class="section-heading"><div><p class="eyebrow">02 / Selected work</p><h2 id="selected-title">A foundation in generative models.</h2></div></div>
-      <p class="section-description">Generative modeling work from my master's research at Fudan University—building foundations in flow matching, diffusion models, and latent conditional generation.</p>
+      <div class="section-heading"><div><p class="eyebrow">02 / Selected work</p><h2 id="selected-title">From generative modeling to World–Action Models.</h2></div></div>
+      <p class="section-description">A first-author paper on World–Action Models, and the generative modeling work whose methods I now bring to embodied AI.</p>
+      <article class="featured-paper" id="work-aaai27">
+        <div class="paper-pending" aria-hidden="true"><span>AAAI-27</span><small>Paper forthcoming</small></div>
+        <div class="paper-copy">
+          <p class="paper-meta">AAAI <span aria-hidden="true">/</span> 2027 <span aria-hidden="true">/</span> First author</p>
+          <h3>World–Action Models</h3>
+          <p class="paper-title">Title and details forthcoming</p>
+          <p class="paper-summary">A first-author paper on World–Action Models for embodied intelligence, accepted at AAAI-27. The title, paper, and links will be added here once the work is public.</p>
+        </div>
+      </article>
       {% assign selected_pubs = site.publications | where: 'selected', true | sort: 'selected_order' %}
       {% for item in selected_pubs %}
       <article class="featured-paper" id="work-{{ item.short_name | downcase }}">
@@ -65,28 +86,36 @@ navbar_title: Home
         </div>
       </article>
       {% endfor %}
-      <a class="text-link archive-link" href="{{ '/publications' | relative_url }}">View all {{ site.publications | size }} publications <span aria-hidden="true">→</span></a>
+      <a class="text-link archive-link" href="{{ '/publications' | relative_url }}">View all publications <span aria-hidden="true">→</span></a>
     </section>
 
     <section id="technical-focus" class="technical-focus" aria-labelledby="focus-title">
-      <p class="eyebrow">03 / Technical focus</p>
-      <h2 id="focus-title">Embodied AI &amp; generative foundations.</h2>
+      <p class="eyebrow">03 / Capabilities</p>
+      <h2 id="focus-title">Embodied AI, built on generative foundations.</h2>
       <dl class="focus-list">
         <div class="focus-row">
-          <dt>Embodied AI &amp; WAM</dt>
-          <dd>World–Action Models (WAMs) · Native long-horizon training · Long-horizon memory · Simulation &amp; robotics benchmarks · RL post-training</dd>
+          <dt>World–Action Models</dt>
+          <dd>Joint world and action modeling · Action generation · Long-horizon memory · Native long-horizon training</dd>
         </div>
         <div class="focus-row">
           <dt>Generative modeling</dt>
-          <dd>Optimal-transport flow matching · Diffusion models · Latent VAEs · DiT &amp; block-structured attention · Multi-condition CFG</dd>
+          <dd>DiT &amp; structured attention · Optimal-transport flow matching · Diffusion models · Latent VAEs · Multi-condition CFG</dd>
+        </div>
+        <div class="focus-row">
+          <dt>Training &amp; evaluation</dt>
+          <dd>Large-scale GPU training · RL post-training · Simulation &amp; robotics benchmarks</dd>
+        </div>
+        <div class="focus-row">
+          <dt>Research engineering</dt>
+          <dd>PyTorch · Reproducible research code · Python packaging (PyPI) · Hugging Face releases · uv &amp; pytest</dd>
         </div>
       </dl>
     </section>
 
     <section class="research-background" aria-labelledby="background-title">
       <p class="eyebrow">04 / Background</p>
-      <h2 id="background-title">Earlier research.</h2>
-      <p>My undergraduate research at Nanchang University covered radiation-belt electron flux forecasting and wireless sensor network deployment.</p>
+      <h2 id="background-title">Before embodied AI.</h2>
+      <p>During my M.Eng. at Fudan University, I worked on generative models for single-cell biology, first-authoring SAVE (ICLR 2026) alongside co-authored work at IJCAI, Briefings in Bioinformatics, and IEEE/ACM TCBB. My undergraduate research at Nanchang University covered radiation-belt electron flux forecasting and wireless sensor network deployment.</p>
     </section>
 
     <section class="updates" aria-labelledby="updates-title">
@@ -98,7 +127,7 @@ navbar_title: Home
     <section id="contact" class="contact-section" aria-labelledby="contact-title">
       <p class="eyebrow">Get in touch</p>
       <h2 id="contact-title">Let's talk embodied intelligence.</h2>
-      <p>I welcome conversations about research and roles in embodied AI, especially WAMs, memory, and generative modeling.</p>
+      <p>I'm happy to connect about research collaborations, talks, and exchanges in embodied AI—especially World–Action Models, long-horizon memory, and generative modeling.</p>
       <a class="contact-email" href="mailto:{{ site.data.profile.email }}">{{ site.data.profile.email }} <span aria-hidden="true">↗</span></a>
     </section>
   </div>

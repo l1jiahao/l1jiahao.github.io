@@ -7,7 +7,7 @@ positions:
 - name: WAM · Memory
 
 email: "argonli.ai@gmail.com"
-# cv_link: /assets/files/cv.pdf
+cv_link: /assets/files/cv.pdf   # 公开版 CV（不写雇主名），源文件 scripts/cv/cv.html，用 scripts/cv/build-cv.sh 重新生成
 # gscholar: xFmQpf4AAAAJ        # 填入自己的 Google Scholar ID 后会显示图标
 github: l1jiahao
 twitter: argonx12
